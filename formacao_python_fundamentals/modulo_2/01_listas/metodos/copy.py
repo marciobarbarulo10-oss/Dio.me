@@ -1,3 +1,5 @@
+# Método copy(): cria uma lista nova; mudar a cópia não altera a original.
+
 lista = [1, "Python", [40, 30, 20]]
 
 l2 = lista.copy()

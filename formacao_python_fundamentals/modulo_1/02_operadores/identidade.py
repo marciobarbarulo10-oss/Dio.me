@@ -1,3 +1,5 @@
+# Operadores de identidade: is e is not, que comparam se dois nomes apontam para o mesmo objeto.
+
 # Exemplo
 curso = "Curso de Python"
 nome_curso = curso

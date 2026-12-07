@@ -1,3 +1,5 @@
+# Listas aninhadas (matriz): acessar linha e coluna com dois índices.
+
 #Exemplo = Listas aninhadas
 matriz = [
     [1, "a", 2],

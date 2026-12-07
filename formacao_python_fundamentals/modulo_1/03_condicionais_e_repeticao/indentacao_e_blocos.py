@@ -1,3 +1,5 @@
+# Indentação: em Python o recuo define o que pertence a cada bloco.
+
 #bloco em python 
 #def sacar(self, valor: float) None:
     #if sel.saldo >= valor:
@@ -15,7 +17,6 @@ def sacar(valor):
 
 def depositar(valor):
     saldo = 500
-
-saldo += valor
+    saldo += valor
 
 sacar(100)

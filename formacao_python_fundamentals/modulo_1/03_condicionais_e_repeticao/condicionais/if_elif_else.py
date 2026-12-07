@@ -1,3 +1,7 @@
+# Condicionais com if, if/else e if/elif/else, num exemplo de saque.
+
+import sys
+
 #Exemplo 1(if)
 saldo = 2000.0
 saque = float(input("Informe o valor do saque: "))

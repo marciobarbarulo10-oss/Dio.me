@@ -1,3 +1,5 @@
+# Operadores de comparação: ==, !=, >, >=, < e <=.
+
 # Igualdade
 saldo = 450
 saque = 200

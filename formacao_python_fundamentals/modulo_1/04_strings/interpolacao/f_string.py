@@ -1,3 +1,5 @@
+# Interpolação com f-string, a forma mais usada hoje.
+
 #Exemplo
 nome = "Guilherme"
 Idade = 28

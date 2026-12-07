@@ -1,3 +1,5 @@
+# Conversão entre tipos com int(), float() e str(), e a diferença entre / e //.
+
 print(int(1.93))
 print(int("10"))
 print(float("10.10"))

@@ -1,3 +1,5 @@
+# Tuplas aninhadas (matriz): acesso com dois índices.
+
 matriz = (
     (1, "a", 2),
     ("b", 3, 4),

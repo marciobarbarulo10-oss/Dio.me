@@ -1,3 +1,5 @@
+# Percorrer uma lista com for.
+
 #Iterar listas
 
 carros = ["gol", "celta", "palio"]

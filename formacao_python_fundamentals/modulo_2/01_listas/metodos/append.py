@@ -1,3 +1,5 @@
+# Método append(): adiciona um item no fim da lista.
+
 #Exemplo 
 lista = []
 

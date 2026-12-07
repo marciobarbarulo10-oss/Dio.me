@@ -1,3 +1,5 @@
+# Interpolação no estilo antigo, com o operador % (%s, %d).
+
 #Exemplo
 nome = "Guilherme"
 Idade = 28

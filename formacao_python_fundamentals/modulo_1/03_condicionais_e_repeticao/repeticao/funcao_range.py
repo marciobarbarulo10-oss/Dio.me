@@ -1,3 +1,5 @@
+# Função range() para gerar sequências de números, inclusive com passo (tabuada do 5).
+
 #Exemplos
 list(range(4))
 

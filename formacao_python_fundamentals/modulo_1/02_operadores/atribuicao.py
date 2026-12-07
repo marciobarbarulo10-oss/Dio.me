@@ -1,3 +1,5 @@
+# Operadores de atribuição: =, +=, -=, *=, /=, //=, %= e **=.
+
 # Atribuição Simples
 saldo = 500
 

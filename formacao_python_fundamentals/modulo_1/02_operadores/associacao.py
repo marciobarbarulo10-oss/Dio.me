@@ -1,3 +1,5 @@
+# Operadores de associação: in e not in, para saber se um valor está numa sequência.
+
 curso = "Curso de Python"
 frutas = ["laranja", "uva", "limao"]
 saques = [1500, 100]

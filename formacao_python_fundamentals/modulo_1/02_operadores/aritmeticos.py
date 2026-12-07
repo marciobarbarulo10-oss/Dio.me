@@ -1,3 +1,5 @@
+# Operadores aritméticos (+, -, *, /, //, %, **) e a ordem de precedência.
+
 # Adição
 print (1 + 1)
 

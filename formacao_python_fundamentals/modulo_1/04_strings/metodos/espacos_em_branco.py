@@ -1,3 +1,5 @@
+# Métodos strip(), lstrip() e rstrip() para tirar espaços das pontas.
+
 #Exemplo
 curso = "   Python"
 

@@ -1,3 +1,5 @@
+# Operadores lógicos and, or e not, e o uso de parênteses para deixar a regra clara.
+
 # Operador E
 saldo = 1000
 saque = 200

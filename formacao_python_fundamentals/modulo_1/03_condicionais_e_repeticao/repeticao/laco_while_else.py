@@ -1,3 +1,5 @@
+# Laço while com else: a mensagem final aparece quando o laço termina sem break.
+
 #Exemplo
 opcao =-1
 

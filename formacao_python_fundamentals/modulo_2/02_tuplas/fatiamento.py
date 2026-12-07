@@ -1,3 +1,5 @@
+# Fatiamento de tuplas, igual ao de listas.
+
 tupla = ("p", "y", "t", "h", "o", "n")
 print(tupla[2:])
 print(tupla[:2])

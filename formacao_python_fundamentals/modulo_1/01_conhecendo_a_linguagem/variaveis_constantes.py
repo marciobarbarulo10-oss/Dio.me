@@ -1,3 +1,5 @@
+# Variáveis podem mudar de valor; constantes são escritas em maiúsculas por convenção.
+
 nome = "Márcio"
 idade = 23
 

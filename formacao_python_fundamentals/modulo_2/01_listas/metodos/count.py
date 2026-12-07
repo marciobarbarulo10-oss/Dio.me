@@ -1,3 +1,5 @@
+# Método count(): quantas vezes um valor aparece na lista.
+
 cores = ["vermelho", "azul", "verde", "azul"]
 
 print(cores.count("vermelho"))

@@ -1,3 +1,5 @@
+# Entrada com input() e saída com print(), usando os parâmetros end e sep.
+
 nome = input("Informe o seu nome: ")
 idade = input("Informe sua idade: ")
 

@@ -1,6 +1,8 @@
+# Laço for com else: o bloco else roda quando o laço termina sem break.
+
 #Exemplo
 texto = input("Informe um texto: ")
-VOGAIS = AEIOU
+VOGAIS = "AEIOU"
 
 for letra in texto:
     if letra.upper() in VOGAIS:

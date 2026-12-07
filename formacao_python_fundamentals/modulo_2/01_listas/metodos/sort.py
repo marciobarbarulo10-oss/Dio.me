@@ -1,3 +1,5 @@
+# Método sort(): ordena a própria lista, inclusive ao contrário e por um critério (tamanho do texto).
+
 linguagens = ["python", "js", "c", "java", "csharp"]
 
 linguagens.sort()

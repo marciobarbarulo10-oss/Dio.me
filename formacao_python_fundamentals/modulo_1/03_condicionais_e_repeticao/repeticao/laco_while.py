@@ -1,3 +1,5 @@
+# Laço while: repete o menu até a pessoa escolher 0.
+
 #exemplo
 opcao =-1
 

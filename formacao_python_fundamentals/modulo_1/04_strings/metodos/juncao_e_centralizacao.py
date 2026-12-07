@@ -1,3 +1,5 @@
+# Métodos center() e join(): centralizar texto e juntar caracteres com um separador.
+
 #Exemplo
 curso = "   Python"
 

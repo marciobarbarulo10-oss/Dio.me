@@ -1,3 +1,5 @@
+# Fatiamento de listas: [início:fim:passo].
+
 #Exemplo = Fatiamento
 lista = ["p", "y", "t", "h", "o", "n"]
 

@@ -1,3 +1,5 @@
+# Fatiamento de strings: [início:fim:passo], inclusive para inverter o texto.
+
 #Exemplo
 nome = "Guilherme Arthur de Carvalho"
 

@@ -1,3 +1,5 @@
+# Formas de criar listas: colchetes, list() a partir de texto e de range(), e listas com tipos variados.
+
 #Exemplo
 #frutas = ["laranja", "maca", "uva"]
 #frutas = []

@@ -1,3 +1,5 @@
+# Tuplas: sequências que não podem ser alteradas; acesso por índice positivo e negativo.
+
 #exemplo
 #Frutas = ("laranja, "pera, "uva",)
 #Letras = tuple("python")
